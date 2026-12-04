@@ -1,5 +1,5 @@
-SELECT order_date, SUM(amount) AS total_amount
+SELECT order_date, COUNT(*) AS order_count
 FROM orders
 GROUP BY order_date
-ORDER BY total_amount DESC
+ORDER BY order_count DESC
 LIMIT 1;
